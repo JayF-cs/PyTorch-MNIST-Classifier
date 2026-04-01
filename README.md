@@ -4,7 +4,7 @@ A foundational deep learning project demonstrating a basic **Convolutional Neura
 
 This project is an excellent starting point for understanding core concepts of neural networks, data loading, model training, and evaluation in the PyTorch framework.
 
-## 🚀 Key Features
+## Key Features
 
 * **Data Preparation:** Loads the MNIST dataset and applies necessary normalization and tensor transformations.
 * **CNN Architecture:** Implements a simple, two-layer CNN followed by max-pooling and fully connected layers.
@@ -12,7 +12,7 @@ This project is an excellent starting point for understanding core concepts of n
 * **Evaluation:** Calculates the final test accuracy on unseen data.
 * **Visualization:** Displays a sample test image with the model's prediction versus the actual label.
 
-## ⚙️ Requirements
+## Requirements
 
 To run this code, you'll need the following Python libraries:
 
